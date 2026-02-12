@@ -1,6 +1,47 @@
-export const metadata = {
-  title: "Risk Scoring & Analysis - Nexula AI",
-  description: "Executive-level security risk reports and intelligent prioritization for AI systems",
+import type { Metadata } from "next"
+
+export const metadata: Metadata = {
+  title: "AI Risk Scoring & Analysis - Executive Security Reports & Prioritization",
+  description:
+    "Executive-level AI security risk reports with intelligent prioritization. CVSS-based scoring, asset criticality, exposure analysis, and CERT-In compliance dashboards for C-suite and security teams.",
+  keywords: [
+    "AI risk scoring",
+    "security risk analysis",
+    "vulnerability prioritization",
+    "CVSS scoring",
+    "executive security dashboard",
+    "security posture",
+    "risk assessment AI",
+    "compliance reporting",
+    "CERT-In dashboard",
+    "security metrics",
+    "threat prioritization",
+    "ML risk assessment",
+  ],
+  openGraph: {
+    title: "AI Risk Scoring & Analysis - Executive Security Reports",
+    description:
+      "Executive-level AI security risk reports with intelligent prioritization and compliance dashboards.",
+    url: "https://nexula.one/risk-scoring",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula Risk Scoring",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AI Risk Scoring & Analysis - Executive Security Reports",
+    description:
+      "Executive-level AI security risk reports with CVSS scoring and prioritization.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/risk-scoring",
+  },
 }
 
 export default function RiskScoringPage() {

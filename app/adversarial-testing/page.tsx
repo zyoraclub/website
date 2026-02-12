@@ -1,9 +1,49 @@
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
 
-export const metadata = {
-  title: "Adversarial Testing - Nexula AI",
-  description: "Test your ML models against adversarial attacks, evasion techniques, and robustness challenges.",
+import type { Metadata } from "next"
+
+export const metadata: Metadata = {
+  title: "Adversarial Testing for AI Models - Attack Simulation & Robustness Testing",
+  description:
+    "Test AI/ML models against adversarial attacks, evasion techniques, FGSM, PGD attacks. Automated robustness testing for TensorFlow, PyTorch models. Find vulnerabilities before attackers do.",
+  keywords: [
+    "adversarial testing",
+    "AI model attacks",
+    "FGSM attack",
+    "PGD attack",
+    "model robustness testing",
+    "evasion attacks ML",
+    "adversarial examples",
+    "AI red team",
+    "ML attack simulation",
+    "model vulnerability testing",
+    "adversarial machine learning",
+  ],
+  openGraph: {
+    title: "Adversarial Testing for AI Models",
+    description:
+      "Test models against adversarial attacks, FGSM, PGD. Automated robustness testing.",
+    url: "https://nexula.one/adversarial-testing",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula Adversarial Testing",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Adversarial Testing for AI Models",
+    description:
+      "Find AI vulnerabilities before attackers. FGSM, PGD attack simulation.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/adversarial-testing",
+  },
 }
 
 export default function AdversarialTestingPage() {

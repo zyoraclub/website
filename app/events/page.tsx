@@ -1,6 +1,47 @@
+import type { Metadata } from "next"
 import { Card } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Calendar } from "lucide-react"
+
+export const metadata: Metadata = {
+  title: "Events - AI Security Conferences, Webinars & Meetups",
+  description:
+    "Join Nexula AI at conferences, webinars, and community meetups on AI security, ML vulnerability management, and CERT-In compliance in India.",
+  keywords: [
+    "AI security events",
+    "cybersecurity conferences India",
+    "ML security webinars",
+    "CERT-In compliance events",
+    "AI security meetups",
+    "Nexula events",
+    "cybersecurity webinars",
+    "AI security conferences",
+  ],
+  openGraph: {
+    title: "Events - AI Security Conferences & Webinars",
+    description:
+      "Join Nexula AI at conferences, webinars, and community meetups on AI security.",
+    url: "https://nexula.one/events",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula AI Events",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Events - AI Security Conferences & Webinars",
+    description:
+      "Join Nexula at conferences and webinars on AI security and compliance.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/events",
+  },
+}
 
 export default function EventsPage() {
   return (

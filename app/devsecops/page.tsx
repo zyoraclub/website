@@ -1,6 +1,47 @@
-export const metadata = {
-  title: "DevSecOps Integration - Nexula AI",
-  description: "Seamless security integration into your CI/CD pipelines and development workflow",
+import type { Metadata } from "next"
+
+export const metadata: Metadata = {
+  title: "AI DevSecOps Integration - GitHub Actions, GitLab CI, Jenkins, MLOps",
+  description:
+    "Integrate AI security into CI/CD pipelines. GitHub Actions, GitLab CI, Jenkins, Azure DevOps integrations. MLOps security for MLflow, Kubeflow, SageMaker, Azure ML. Shift-left AI security.",
+  keywords: [
+    "DevSecOps AI",
+    "AI CI/CD security",
+    "GitHub Actions AI security",
+    "GitLab CI ML security",
+    "Jenkins AI scanner",
+    "MLOps security",
+    "MLflow security",
+    "Kubeflow security",
+    "SageMaker security",
+    "Azure ML security",
+    "shift-left AI security",
+    "pipeline security",
+  ],
+  openGraph: {
+    title: "AI DevSecOps Integration - CI/CD & MLOps Security",
+    description:
+      "GitHub Actions, GitLab CI, Jenkins, MLflow, Kubeflow integrations. Shift-left AI security.",
+    url: "https://nexula.one/devsecops",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula DevSecOps Integration",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AI DevSecOps Integration",
+    description:
+      "CI/CD and MLOps security. GitHub Actions, GitLab, Jenkins, MLflow integrations.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/devsecops",
+  },
 }
 
 export default function DevSecOpsPage() {

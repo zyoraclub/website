@@ -24,9 +24,50 @@ import { TbBrandAzure } from "react-icons/tb"
 import { HiMail } from "react-icons/hi"
 import { GitBranch, Container, Link2, Workflow } from "lucide-react"
 
-export const metadata = {
-  title: "Integrations - Nexula AI",
-  description: "Connect Nexula with 19+ platforms including GitHub, GitLab, AWS, Azure, Docker, Kubernetes, and more.",
+import type { Metadata } from "next"
+
+export const metadata: Metadata = {
+  title: "19+ Integrations - GitHub, AWS, Azure, Docker, Kubernetes, MLOps",
+  description:
+    "Connect Nexula with 19+ platforms: GitHub, GitLab, AWS SageMaker, Azure ML, Docker, Kubernetes, Hugging Face, MLflow, Slack, Jira. Seamless AI security integration for your tech stack.",
+  keywords: [
+    "AI security integrations",
+    "GitHub security integration",
+    "AWS SageMaker integration",
+    "Azure ML security",
+    "Docker security scanner",
+    "Kubernetes security",
+    "Hugging Face integration",
+    "MLflow security",
+    "Slack security alerts",
+    "Jira integration",
+    "GitLab CI security",
+    "Jenkins integration",
+  ],
+  openGraph: {
+    title: "19+ AI Security Integrations",
+    description:
+      "GitHub, AWS, Azure, Docker, Kubernetes, Hugging Face, MLflow, Slack, Jira integrations.",
+    url: "https://nexula.one/integrations",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula Integrations",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "19+ AI Security Integrations",
+    description:
+      "Connect with GitHub, AWS, Azure, Docker, Kubernetes, MLflow, and more.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/integrations",
+  },
 }
 
 const integrations = {

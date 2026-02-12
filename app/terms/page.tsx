@@ -4,9 +4,44 @@ import { Button } from "@/components/ui/button"
 import Link from "next/link"
 
 export const metadata: Metadata = {
-  title: "Terms of Service - Nexula AI",
+  title: "Terms of Service - Nexula AI | Legal Agreement & CERT-In Compliance",
   description:
-    "Nexula AI Terms of Service. Understanding the terms, conditions, and agreement for using our AI security platform.",
+    "Nexula AI Terms of Service. Understand the terms, conditions, billing, SLA, liability, and CERT-In compliance requirements for using our AI security platform in India.",
+  keywords: [
+    "Nexula terms of service",
+    "AI security terms",
+    "CERT-In compliance terms",
+    "cybersecurity legal agreement",
+    "SaaS terms India",
+    "AI platform terms",
+    "ML security agreement",
+    "enterprise SLA",
+    "data processing terms",
+  ],
+  openGraph: {
+    title: "Terms of Service - Nexula AI",
+    description:
+      "Terms, conditions, and legal agreement for using Nexula AI security platform.",
+    url: "https://nexula.one/terms",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula Terms of Service",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Terms of Service - Nexula AI",
+    description:
+      "Terms, conditions, and legal agreement for Nexula AI security platform.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/terms",
+  },
 }
 
 export default function TermsOfServicePage() {

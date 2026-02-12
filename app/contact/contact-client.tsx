@@ -284,8 +284,8 @@ export default function ContactPageClient() {
                           +91 8940189694
                         </a>
                         <br />
-                        <a href="tel:+919944224438" className="hover:text-primary transition-colors">
-                          +91 9944224438
+                        <a href="tel:+919944224384" className="hover:text-primary transition-colors">
+                          +91 9944224384
                         </a>
                       </div>
                     </div>

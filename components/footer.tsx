@@ -89,9 +89,14 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="#" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+                <a
+                  href="https://write.nexula.one/blog"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+                >
                   Blog
-                </Link>
+                </a>
               </li>
             </ul>
           </div>

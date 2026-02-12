@@ -1,3 +1,51 @@
+import type { Metadata } from "next"
+
+export const metadata: Metadata = {
+  title: "SBOM & AIBOM Generation - AI Bill of Materials for ML Systems",
+  description:
+    "Generate comprehensive SBOM and AIBOM for AI/ML systems. Track TensorFlow, PyTorch, Hugging Face models, dependencies, and training data. Export to CycloneDX, SPDX, SWID formats. Supply chain transparency for AI.",
+  keywords: [
+    "SBOM generator",
+    "AIBOM generator",
+    "AI bill of materials",
+    "software bill of materials",
+    "ML SBOM",
+    "AI supply chain",
+    "CycloneDX AI",
+    "SPDX SBOM",
+    "dependency tracking AI",
+    "model tracking",
+    "TensorFlow SBOM",
+    "PyTorch SBOM",
+    "Hugging Face models",
+    "AI dependency graph",
+  ],
+  openGraph: {
+    title: "SBOM & AIBOM Generation - AI Bill of Materials",
+    description:
+      "Track AI models, dependencies, and training data. Export to CycloneDX, SPDX formats. Complete supply chain transparency.",
+    url: "https://nexula.one/sbom",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula SBOM & AIBOM Generator",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "SBOM & AIBOM Generation for AI/ML",
+    description:
+      "Generate AI Bill of Materials. Track models, dependencies, training data. Export to CycloneDX, SPDX.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/sbom",
+  },
+}
+
 export default function SBOMAIBOMPage() {
   return (
     <div className="min-h-screen bg-background">

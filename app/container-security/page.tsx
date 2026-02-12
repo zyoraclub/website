@@ -1,6 +1,47 @@
-export const metadata = {
-  title: "Container Security - Nexula AI",
-  description: "Comprehensive container and registry security scanning for Docker, Kubernetes, and cloud platforms",
+import type { Metadata } from "next"
+
+export const metadata: Metadata = {
+  title: "Container Security - Docker, Kubernetes & Registry Vulnerability Scanning",
+  description:
+    "Comprehensive container security scanning for Docker, Kubernetes, ECR, GCR, ACR. Deep layer analysis, CVE detection, malware scanning, and misconfigurations. Secure your container infrastructure.",
+  keywords: [
+    "container security",
+    "Docker vulnerability scanning",
+    "Kubernetes security",
+    "ECR security scanner",
+    "GCR vulnerability scan",
+    "Azure ACR security",
+    "container image scanning",
+    "Docker CVE detection",
+    "container malware scanning",
+    "registry security",
+    "container layer analysis",
+    "Kubernetes CVE scanner",
+  ],
+  openGraph: {
+    title: "Container Security - Docker, Kubernetes & Registry Scanning",
+    description:
+      "Comprehensive container vulnerability scanning for Docker, Kubernetes, ECR, GCR, ACR.",
+    url: "https://nexula.one/container-security",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula Container Security",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Container Security - Docker & Kubernetes Scanning",
+    description:
+      "Comprehensive container vulnerability scanning for Docker, Kubernetes, and cloud registries.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/container-security",
+  },
 }
 
 export default function ContainerSecurityPage() {

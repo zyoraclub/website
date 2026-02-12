@@ -24,9 +24,51 @@ import { Button } from "@/components/ui/button"
 import Link from "next/link"
 
 export const metadata: Metadata = {
-  title: "Features - Nexula AI Security Platform",
+  title: "18 AI Security Features - Vulnerability Scanning, AIBOM, Compliance, Monitoring",
   description:
-    "Explore Nexula's 18 AI security features including vulnerability scanning, SBOM analysis, CERT-In compliance, model poisoning detection, and real-time monitoring.",
+    "Explore Nexula's 18 AI security features: 14 vulnerability scanners, AIBOM/SBOM generation, CERT-In compliance, model poisoning detection, LLM security, adversarial testing, DevSecOps integration, and real-time monitoring for TensorFlow, PyTorch, and AI infrastructure.",
+  keywords: [
+    "AI security features",
+    "ML security features",
+    "AIBOM generation",
+    "SBOM analysis",
+    "CERT-In compliance",
+    "model poisoning detection",
+    "LLM security testing",
+    "adversarial testing",
+    "DevSecOps AI",
+    "MLOps security",
+    "container security",
+    "secret scanning",
+    "vulnerability scanning",
+    "AI threat detection",
+    "compliance reporting",
+    "risk scoring",
+  ],
+  openGraph: {
+    title: "18 AI Security Features - Complete AI/ML Protection",
+    description:
+      "14 vulnerability scanners, AIBOM generation, CERT-In compliance, model poisoning detection, and real-time monitoring.",
+    url: "https://nexula.one/features",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula AI Security Features",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "18 AI Security Features - Complete Protection",
+    description:
+      "Vulnerability scanning, AIBOM, CERT-In compliance, model poisoning detection, and real-time monitoring.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/features",
+  },
 }
 
 export default function FeaturesPage() {

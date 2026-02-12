@@ -7,9 +7,45 @@ import Image from "next/image"
 import { getWordPressPosts, stripHtmlTags, formatDate } from "@/lib/wordpress"
 
 export const metadata: Metadata = {
-  title: "Blog - AI Security Insights",
+  title: "AI Security Blog - Insights on ML Security, CERT-In Compliance & Threats",
   description:
-    "Read the latest insights on AI security, supply chain protection, vulnerability management, CERT-In compliance, and cybersecurity trends.",
+    "Read the latest insights on AI security, ML supply chain protection, vulnerability management, CERT-In compliance, AIBOM, and emerging cybersecurity threats in India.",
+  keywords: [
+    "AI security blog",
+    "ML security insights",
+    "CERT-In compliance articles",
+    "AI vulnerability management",
+    "machine learning security",
+    "AIBOM blog",
+    "cybersecurity India",
+    "AI supply chain security",
+    "TensorFlow security blog",
+    "PyTorch security articles",
+  ],
+  openGraph: {
+    title: "AI Security Blog - ML Security & CERT-In Compliance Insights",
+    description:
+      "Latest insights on AI security, supply chain protection, and CERT-In compliance.",
+    url: "https://nexula.one/blogs",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula AI Security Blog",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AI Security Blog - ML Security Insights",
+    description:
+      "Latest insights on AI security, supply chain protection, and compliance.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/blogs",
+  },
 }
 
 export default async function BlogsPage() {

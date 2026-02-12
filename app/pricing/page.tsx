@@ -1,12 +1,49 @@
 import type { Metadata } from "next"
 import { Card } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
-import { Check } from "lucide-react"
+import { Check, Rocket, Sparkles, Users, Zap, ArrowRight } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Pricing - Nexula AI Security",
+  title: "AI Security Pricing - Startup ₹6,000/month | Enterprise & Government Plans",
   description:
-    "Simple and transparent pricing for AI security. Startup plans from ₹6,000/month, Enterprise and Government options available. 14-day free trial included.",
+    "Transparent AI security pricing. Startup plan from ₹6,000/month with 14 scanners, AIBOM, compliance reports. Enterprise and Government plans with on-premise deployment, CERT-In compliance, 24/7 support. 14-day free trial.",
+  keywords: [
+    "AI security pricing",
+    "ML security cost",
+    "AIBOM pricing",
+    "vulnerability scanner pricing",
+    "enterprise AI security",
+    "government AI security",
+    "CERT-In compliance pricing",
+    "AI security India",
+    "affordable AI security",
+    "AI security free trial",
+    "startup security pricing",
+  ],
+  openGraph: {
+    title: "AI Security Pricing - Plans Starting ₹6,000/month",
+    description:
+      "Startup, Enterprise, and Government plans. 14 scanners, AIBOM, compliance. 14-day free trial included.",
+    url: "https://nexula.one/pricing",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula AI Security Pricing",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AI Security Pricing - From ₹6,000/month",
+    description:
+      "Startup, Enterprise, Government plans. 14 scanners, AIBOM, CERT-In compliance. 14-day free trial.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/pricing",
+  },
 }
 
 export default function PricingPage() {
@@ -117,9 +154,128 @@ export default function PricingPage() {
         </div>
       </section>
 
+      {/* Startup Pilot Program */}
+      <section className="py-16 px-4">
+        <div className="container mx-auto">
+          <div className="relative max-w-5xl mx-auto">
+            {/* Decorative elements */}
+            <div className="absolute -top-6 -left-6 w-24 h-24 bg-primary/20 rounded-full blur-3xl" />
+            <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-purple-500/20 rounded-full blur-3xl" />
+
+            <Card className="relative overflow-hidden border-2 border-primary/30 bg-gradient-to-br from-primary/5 via-background to-purple-500/5">
+              {/* Badge */}
+              <div className="absolute top-0 right-0">
+                <div className="bg-gradient-to-r from-primary to-purple-600 text-white text-xs font-bold px-4 py-2 rounded-bl-xl">
+                  LIMITED SPOTS
+                </div>
+              </div>
+
+              <div className="p-8 md:p-12">
+                <div className="grid md:grid-cols-2 gap-8 items-center">
+                  {/* Left Content */}
+                  <div className="space-y-6">
+                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20">
+                      <Rocket className="h-4 w-4 text-primary" />
+                      <span className="text-sm font-semibold text-primary">Startup Pilot Program</span>
+                    </div>
+
+                    <div>
+                      <h2 className="text-3xl md:text-4xl font-bold mb-3 bg-gradient-to-r from-foreground to-foreground/70 bg-clip-text">
+                        Build Secure AI from <span className="text-primary">Day One</span>
+                      </h2>
+                      <p className="text-muted-foreground leading-relaxed">
+                        Early-stage startups get exclusive access to enterprise-grade AI security at founder-friendly pricing.
+                        Join the next generation of security-first AI companies.
+                      </p>
+                    </div>
+
+                    <div className="flex flex-wrap gap-4">
+                      <div className="flex items-center gap-2 text-sm">
+                        <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-green-500/10">
+                          <Sparkles className="h-4 w-4 text-green-500" />
+                        </div>
+                        <span>1 month completely free</span>
+                      </div>
+                      <div className="flex items-center gap-2 text-sm">
+                        <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-blue-500/10">
+                          <Users className="h-4 w-4 text-blue-500" />
+                        </div>
+                        <span>Full platform access</span>
+                      </div>
+                      <div className="flex items-center gap-2 text-sm">
+                        <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-purple-500/10">
+                          <Zap className="h-4 w-4 text-purple-500" />
+                        </div>
+                        <span>No credit card required</span>
+                      </div>
+                    </div>
+
+                    <div className="flex flex-col sm:flex-row gap-4">
+                      <Button asChild size="lg" className="bg-gradient-to-r from-primary to-purple-600 hover:from-primary/90 hover:to-purple-600/90 shadow-lg shadow-primary/25">
+                        <a href="https://cloud.nexula.one/register" target="_blank" rel="noopener noreferrer">
+                          Sign Up Free
+                          <ArrowRight className="ml-2 h-4 w-4" />
+                        </a>
+                      </Button>
+                      <Button asChild variant="outline" size="lg" className="border-primary/30 hover:bg-primary/5">
+                        <a href="/contact">Learn More</a>
+                      </Button>
+                    </div>
+                  </div>
+
+                  {/* Right Content - What's Included */}
+                  <div className="bg-card/50 backdrop-blur-sm rounded-2xl border border-border/40 p-6 space-y-4">
+                    <h3 className="font-semibold text-lg flex items-center gap-2">
+                      <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+                      What&apos;s Included
+                    </h3>
+                    <div className="space-y-3">
+                      {[
+                        "All 14 AI/ML security scanners",
+                        "Unlimited AIBOM generation",
+                        "Real-time vulnerability monitoring",
+                        "CERT-In compliance reports",
+                        "Email & Slack alerts",
+                      ].map((item, i) => (
+                        <div key={i} className="flex items-start gap-3">
+                          <div className="w-5 h-5 rounded-full bg-primary/10 flex items-center justify-center shrink-0 mt-0.5">
+                            <Check className="h-3 w-3 text-primary" />
+                          </div>
+                          <span className="text-sm text-muted-foreground">{item}</span>
+                        </div>
+                      ))}
+                    </div>
+                    <div className="pt-4 border-t border-border/40">
+                      <div className="flex items-center justify-between">
+                        <div>
+                          <p className="text-xs text-muted-foreground">First month</p>
+                          <div className="flex items-baseline gap-1">
+                            <span className="text-2xl font-bold text-green-500">FREE</span>
+                          </div>
+                        </div>
+                        <div className="text-right">
+                          <p className="text-xs text-muted-foreground">Then only</p>
+                          <span className="text-lg font-semibold">₹6,000/month</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </Card>
+          </div>
+        </div>
+      </section>
+
       {/* Pricing Cards */}
       <section className="py-24">
         <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl lg:text-4xl font-bold mb-4">Choose Your Plan</h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto text-balance">
+              All plans include 14 security scanners, AIBOM generation, and 14-day free trial
+            </p>
+          </div>
           <div className="grid gap-8 lg:grid-cols-3">
             {plans.map((plan, index) => (
               <Card

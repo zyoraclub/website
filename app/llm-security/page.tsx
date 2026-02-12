@@ -1,6 +1,48 @@
-export const metadata = {
-  title: "LLM & RAG Security - Nexula AI",
-  description: "Comprehensive security for Large Language Models and Retrieval-Augmented Generation systems",
+import type { Metadata } from "next"
+
+export const metadata: Metadata = {
+  title: "LLM Security & RAG Protection - Prompt Injection, Jailbreak Detection",
+  description:
+    "Secure LLM applications against prompt injection, jailbreaks, data leakage, and RAG poisoning. Protect ChatGPT, Claude, Llama integrations. Detect PII exposure and API key leaks in AI applications.",
+  keywords: [
+    "LLM security",
+    "prompt injection detection",
+    "jailbreak detection",
+    "RAG security",
+    "ChatGPT security",
+    "Claude security",
+    "Llama security",
+    "LangChain security",
+    "data leakage prevention",
+    "PII detection AI",
+    "AI application security",
+    "vector database security",
+    "embedding security",
+  ],
+  openGraph: {
+    title: "LLM Security & RAG Protection",
+    description:
+      "Protect against prompt injection, jailbreaks, data leakage. Secure ChatGPT, Claude, Llama integrations.",
+    url: "https://nexula.one/llm-security",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula LLM Security",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "LLM Security & RAG Protection",
+    description:
+      "Prompt injection, jailbreak, data leakage detection for LLM applications.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/llm-security",
+  },
 }
 
 export default function LLMSecurityPage() {

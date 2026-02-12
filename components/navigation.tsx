@@ -129,11 +129,16 @@ export function Navigation() {
 
   const companyLinks = [
     { icon: Building2, href: "/about", label: "About Us", description: "Our story and mission" },
-    { icon: Users, href: "/team", label: "Our Team", description: "Meet the team behind Nexula" },
-    { icon: Newspaper, href: "/newsroom", label: "Newsroom", description: "Latest news and updates" },
+    {
+      icon: Newspaper,
+      href: "https://write.nexula.one/newsroom",
+      label: "Newsroom",
+      description: "Latest news and updates",
+      external: true,
+    },
     {
       icon: Calendar,
-      href: "https://nexula.one/events",
+      href: "https://write.nexula.one/events",
       label: "Events",
       description: "Upcoming events and webinars",
       external: true,
@@ -275,13 +280,15 @@ export function Navigation() {
                 Pricing
               </Link>
 
-              <Link
-                href="/blogs"
+              <a
+                href="https://write.nexula.one/blog"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground"
               >
                 <FileText className="h-4 w-4" />
                 Blogs
-              </Link>
+              </a>
 
               <Link
                 href="/ai-engine"
@@ -419,14 +426,16 @@ export function Navigation() {
                   Pricing
                 </Link>
 
-                <Link
-                  href="/blogs"
+                <a
+                  href="https://write.nexula.one/blog"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="flex items-center gap-2 px-3 py-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   <FileText className="h-4 w-4" />
                   Blogs
-                </Link>
+                </a>
 
                 <Link
                   href="/ai-engine"
@@ -499,15 +508,17 @@ export function Navigation() {
             </span>
           </Link>
 
-          <Link
-            href="/blogs"
+          <a
+            href="https://write.nexula.one/blog"
+            target="_blank"
+            rel="noopener noreferrer"
             className="group relative flex flex-col items-center gap-0.5 sm:gap-1 rounded-xl px-2 sm:px-3 py-1.5 sm:py-2 transition-all hover:bg-primary/10"
           >
             <FileText className="h-4 w-4 sm:h-5 sm:w-5 text-muted-foreground transition-all group-hover:scale-125 group-hover:text-primary" />
             <span className="text-[9px] sm:text-[10px] font-medium text-muted-foreground transition-colors group-hover:text-primary">
               Blogs
             </span>
-          </Link>
+          </a>
 
           <Link
             href="/ai-engine"

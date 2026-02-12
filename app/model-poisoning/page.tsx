@@ -1,6 +1,47 @@
-export const metadata = {
-  title: "Model Poisoning Detection - Nexula AI",
-  description: "Detect tampering and backdoors in pre-trained AI models before deployment",
+import type { Metadata } from "next"
+
+export const metadata: Metadata = {
+  title: "Model Poisoning Detection - Backdoor & Trojan Detection in AI Models",
+  description:
+    "Detect backdoors, trojans, and data poisoning in pre-trained AI models. Scan TensorFlow, PyTorch, Hugging Face models for tampering before deployment. Protect against adversarial model attacks.",
+  keywords: [
+    "model poisoning detection",
+    "backdoor detection AI",
+    "trojan detection ML",
+    "AI model tampering",
+    "data poisoning detection",
+    "adversarial model attacks",
+    "pre-trained model security",
+    "Hugging Face model scanning",
+    "PyTorch model security",
+    "TensorFlow model security",
+    "model integrity verification",
+    "ML supply chain attack",
+  ],
+  openGraph: {
+    title: "Model Poisoning Detection - Backdoor & Trojan Detection",
+    description:
+      "Detect backdoors, trojans, data poisoning in AI models. Scan before deployment.",
+    url: "https://nexula.one/model-poisoning",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula Model Poisoning Detection",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Model Poisoning Detection",
+    description:
+      "Detect backdoors, trojans, data poisoning in pre-trained AI models before deployment.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/model-poisoning",
+  },
 }
 
 export default function ModelPoisoningPage() {

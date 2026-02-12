@@ -1,6 +1,47 @@
-export const metadata = {
-  title: "Real-Time Monitoring - Nexula AI",
-  description: "24/7 continuous security monitoring with instant alerts for your AI systems",
+import type { Metadata } from "next"
+
+export const metadata: Metadata = {
+  title: "Real-Time AI Security Monitoring - 24/7 Vulnerability Detection & Alerts",
+  description:
+    "Continuous AI security monitoring with instant Slack, email, SMS alerts. Track new CVEs, container vulnerabilities, model integrity changes, and anomalous behavior in real-time.",
+  keywords: [
+    "AI security monitoring",
+    "real-time vulnerability detection",
+    "continuous security scanning",
+    "CVE monitoring",
+    "security alerts Slack",
+    "AI threat detection",
+    "ML security dashboard",
+    "container monitoring",
+    "model drift detection",
+    "security posture monitoring",
+    "automated vulnerability alerts",
+    "AI incident response",
+  ],
+  openGraph: {
+    title: "Real-Time AI Security Monitoring - 24/7 Vulnerability Detection",
+    description:
+      "Continuous AI security monitoring with instant alerts for CVEs and threats.",
+    url: "https://nexula.one/monitoring",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula Real-Time Monitoring",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Real-Time AI Security Monitoring - 24/7 Detection",
+    description:
+      "Continuous AI security monitoring with instant Slack, email, SMS alerts.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/monitoring",
+  },
 }
 
 export default function MonitoringPage() {

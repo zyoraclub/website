@@ -1,9 +1,50 @@
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
 
-export const metadata = {
-  title: "Secret Scanning - Nexula AI",
-  description: "Detect exposed API keys, credentials, tokens, and secrets in your AI/ML codebase and model files.",
+import type { Metadata } from "next"
+
+export const metadata: Metadata = {
+  title: "Secret Scanning - Detect API Keys, Credentials & Tokens in AI/ML Code",
+  description:
+    "Detect 200+ secret types: AWS, GCP, Azure, OpenAI, HuggingFace API keys, tokens, passwords in Jupyter notebooks, model configs, and code. Pre-commit hooks, git history scanning, PR blocking.",
+  keywords: [
+    "secret scanning",
+    "API key detection",
+    "credential leak prevention",
+    "token scanning",
+    "AWS key detection",
+    "OpenAI API key scanner",
+    "HuggingFace token detection",
+    "Jupyter notebook secrets",
+    "git secret scanner",
+    "pre-commit hooks secrets",
+    "credential exposure",
+    "ML secret scanning",
+  ],
+  openGraph: {
+    title: "Secret Scanning - Detect API Keys & Credentials in AI/ML Code",
+    description:
+      "Detect 200+ secret types in code, notebooks, and configs. Pre-commit hooks and PR blocking.",
+    url: "https://nexula.one/secret-scanning",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula Secret Scanning",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Secret Scanning - Detect API Keys & Credentials",
+    description:
+      "Detect 200+ secret types: AWS, GCP, OpenAI keys in code, notebooks, and configs.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/secret-scanning",
+  },
 }
 
 export default function SecretScanningPage() {

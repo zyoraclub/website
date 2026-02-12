@@ -1,9 +1,50 @@
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
 
-export const metadata = {
-  title: "Model Fingerprinting - Nexula AI",
-  description: "Cryptographic signatures for ML models. Detect tampering, verify integrity, and track model lineage across deployments.",
+import type { Metadata } from "next"
+
+export const metadata: Metadata = {
+  title: "Model Fingerprinting - Cryptographic Signatures for ML Model Integrity",
+  description:
+    "Generate SHA-256 cryptographic fingerprints for ML models. Detect tampering, verify integrity, and track model lineage across deployments. Support for PyTorch, TensorFlow, ONNX, Hugging Face.",
+  keywords: [
+    "model fingerprinting",
+    "ML model integrity",
+    "cryptographic signatures AI",
+    "model tampering detection",
+    "SHA-256 model hash",
+    "model verification",
+    "PyTorch model signing",
+    "TensorFlow model fingerprint",
+    "ONNX model integrity",
+    "Hugging Face model verification",
+    "model supply chain security",
+    "model backdoor detection",
+  ],
+  openGraph: {
+    title: "Model Fingerprinting - Cryptographic Signatures for ML Models",
+    description:
+      "Generate SHA-256 fingerprints to detect tampering, verify integrity, and track model lineage.",
+    url: "https://nexula.one/model-fingerprinting",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula Model Fingerprinting",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Model Fingerprinting - Cryptographic Signatures for ML Models",
+    description:
+      "Generate SHA-256 fingerprints to verify ML model integrity and detect tampering.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/model-fingerprinting",
+  },
 }
 
 export default function ModelFingerprintingPage() {

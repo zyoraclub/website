@@ -8,9 +8,44 @@ import Image from "next/image"
 import { Calendar, ArrowRight, Newspaper } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Newsroom - Latest Updates from Nexula AI",
+  title: "Newsroom - Latest Updates & Press Releases from Nexula AI",
   description:
-    "Stay updated with the latest news, announcements, and press releases from Nexula AI on AI security innovations.",
+    "Stay updated with the latest news, announcements, product launches, and press releases from Nexula AI on AI security innovations and CERT-In compliance.",
+  keywords: [
+    "Nexula news",
+    "AI security news",
+    "Nexula press releases",
+    "AI security announcements",
+    "ML security updates",
+    "CERT-In compliance news",
+    "AI startup news India",
+    "cybersecurity press release",
+    "Nexula product updates",
+  ],
+  openGraph: {
+    title: "Newsroom - Latest Updates from Nexula AI",
+    description:
+      "Latest news, announcements, and press releases from Nexula AI.",
+    url: "https://nexula.one/newsroom",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula AI Newsroom",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Newsroom - Nexula AI Updates",
+    description:
+      "Latest news, announcements, and press releases from Nexula AI.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/newsroom",
+  },
 }
 
 export const revalidate = 60

@@ -49,7 +49,7 @@ export default function AIEngineClientPage() {
               variants={fadeInUp}
               className="mb-8 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto text-balance"
             >
-              Enterprise-grade AI model trained on NVIDIA L4 GPUs for lightning-fast vulnerability analysis and CERT-In
+              Enterprise-grade AI model trained on NVIDIA A100 GPUs for lightning-fast vulnerability analysis and CERT-In
               compliance
             </motion.p>
 
@@ -85,10 +85,10 @@ export default function AIEngineClientPage() {
           >
             {[
               { label: "Base Model", value: "Nexula-AIBOM-8B", detail: "8 billion parameters" },
-              { label: "Training Infrastructure", value: "NVIDIA L4 GPUs", detail: "Enterprise-grade computing" },
+              { label: "Training Infrastructure", value: "NVIDIA A100 GPUs", detail: "Enterprise-grade computing" },
               { label: "Fine-tuning Method", value: "LoRA", detail: "Low-Rank Adaptation for precision" },
               { label: "Training Dataset", value: "10,050+", detail: "Real-world vulnerability examples" },
-              { label: "Memory Configuration", value: "32GB VRAM", detail: "4-bit quantization optimization" },
+              { label: "Memory Configuration", value: "80GB VRAM", detail: "4-bit quantization optimization" },
               { label: "Specialization", value: "CERT-In Compliance", detail: "Indian enterprise cybersecurity" },
             ].map((spec, idx) => (
               <motion.div
@@ -203,7 +203,7 @@ export default function AIEngineClientPage() {
           >
             {[
               { metric: "Sub-second", label: "Inference Speed" },
-              { metric: "32GB", label: "VRAM Capacity" },
+              { metric: "80GB", label: "VRAM Capacity" },
               { metric: "10,050+", label: "Training Samples" },
               { metric: "1000+", label: "Concurrent Scans" },
             ].map((item, idx) => (

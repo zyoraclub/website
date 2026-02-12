@@ -1,6 +1,47 @@
-export const metadata = {
-  title: "Model Provenance - Nexula AI",
-  description: "Track and verify AI model origins, lineage, and supply chain integrity",
+import type { Metadata } from "next"
+
+export const metadata: Metadata = {
+  title: "Model Provenance - Track AI Model Origins, Lineage & Supply Chain",
+  description:
+    "Complete AI model provenance tracking. Verify model origins, track fine-tuning history, monitor modifications, and maintain chain-of-custody from source to production deployment.",
+  keywords: [
+    "model provenance",
+    "AI model lineage",
+    "model supply chain",
+    "model origin tracking",
+    "fine-tuning history",
+    "model chain of custody",
+    "AI audit trail",
+    "model modification tracking",
+    "Hugging Face provenance",
+    "model version control",
+    "ML model governance",
+    "AI compliance tracking",
+  ],
+  openGraph: {
+    title: "Model Provenance - Track AI Model Origins & Lineage",
+    description:
+      "Complete AI model provenance tracking from source to production deployment.",
+    url: "https://nexula.one/model-provenance",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula Model Provenance",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Model Provenance - Track AI Model Origins & Lineage",
+    description:
+      "Complete AI model provenance tracking. Verify origins and track modifications.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/model-provenance",
+  },
 }
 
 export default function ModelProvenancePage() {

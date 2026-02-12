@@ -4,9 +4,45 @@ import Link from "next/link"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Privacy Policy - Nexula AI",
+  title: "Privacy Policy - Nexula AI | Data Protection & CERT-In Compliance",
   description:
-    "Read Nexula's privacy policy. Learn how we protect your data, comply with CERT-In requirements, and ensure data localization in India.",
+    "Read Nexula's privacy policy. Learn how we protect your data with AES-256 encryption, comply with CERT-In requirements, and ensure data localization in India. GDPR-aligned practices.",
+  keywords: [
+    "Nexula privacy policy",
+    "AI data protection",
+    "CERT-In compliance privacy",
+    "data localization India",
+    "AES-256 encryption",
+    "cybersecurity privacy",
+    "ML data security",
+    "Indian data protection law",
+    "SBOM data privacy",
+    "AI security privacy",
+  ],
+  openGraph: {
+    title: "Privacy Policy - Nexula AI | Data Protection",
+    description:
+      "How Nexula protects your data with encryption, CERT-In compliance, and data localization.",
+    url: "https://nexula.one/privacy",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula Privacy Policy",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Privacy Policy - Nexula AI",
+    description:
+      "How Nexula protects your data with encryption and CERT-In compliance.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/privacy",
+  },
 }
 
 export default function PrivacyPolicyPage() {

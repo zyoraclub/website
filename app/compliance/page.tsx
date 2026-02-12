@@ -4,9 +4,49 @@ import { Button } from "@/components/ui/button"
 import Link from "next/link"
 
 export const metadata: Metadata = {
-  title: "CERT-In Compliance - Nexula AI Security Platform",
+  title: "CERT-In Compliance for AI Systems - 6-Hour Incident Reporting | Indian IT Act",
   description:
-    "India's first CERT-In compliant AI security platform. Meet Indian IT Act requirements with automated compliance, 6-hour incident reporting, and data localization.",
+    "India's first CERT-In compliant AI security platform. Automated 6-hour incident reporting, 180-day log retention, Indian data localization, regulator-ready reports. Meet Indian IT Act Section 70B requirements for AI/ML systems.",
+  keywords: [
+    "CERT-In compliance",
+    "CERT-In AI security",
+    "Indian IT Act compliance",
+    "6 hour incident reporting",
+    "cyber security compliance India",
+    "data localization India",
+    "AI compliance India",
+    "Section 70B compliance",
+    "government AI security",
+    "BFSI AI compliance",
+    "healthcare AI compliance",
+    "critical infrastructure security",
+    "regulator compliance reports",
+    "Indian cyber security",
+  ],
+  openGraph: {
+    title: "CERT-In Compliance for AI Systems - Meet Indian IT Act Requirements",
+    description:
+      "Automated 6-hour incident reporting, data localization, regulator-ready reports for AI/ML systems.",
+    url: "https://nexula.one/compliance",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Nexula CERT-In Compliance",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "CERT-In Compliance for AI Systems",
+    description:
+      "6-hour incident reporting, data localization, regulator-ready reports. Meet Indian IT Act requirements.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/compliance",
+  },
 }
 
 export default function CompliancePage() {

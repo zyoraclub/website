@@ -3,9 +3,45 @@ import { Card } from "@/components/ui/card"
 import { Target, Eye, Award, Users } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "About Nexula - India's AI Security Pioneer",
+  title: "About Nexula - India's First AI Security Company | Built in Bharat",
   description:
-    "Learn about Nexula's mission to democratize AI security across India. Built from tier-3 India, securing AI systems globally with 11+ language support.",
+    "Nexula is India's first AI/ML supply chain security company. Built from tier-3 India, securing AI systems for enterprises and government with 11+ Indian language support. Democratizing AI security across Bharat.",
+  keywords: [
+    "Nexula AI",
+    "AI security company India",
+    "ML security startup",
+    "Indian AI security",
+    "tier-3 India startup",
+    "AI security Bharat",
+    "multilingual AI security",
+    "Indian language AI",
+    "enterprise AI security India",
+    "government AI security India",
+  ],
+  openGraph: {
+    title: "About Nexula - India's First AI Security Company",
+    description:
+      "Built from tier-3 India, securing AI systems globally. 11+ Indian language support.",
+    url: "https://nexula.one/about",
+    type: "website",
+    images: [
+      {
+        url: "/nexula-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "About Nexula AI",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About Nexula - India's AI Security Pioneer",
+    description:
+      "India's first AI security company. Built from tier-3 India, securing AI globally.",
+  },
+  alternates: {
+    canonical: "https://nexula.one/about",
+  },
 }
 
 export default function AboutPage() {
